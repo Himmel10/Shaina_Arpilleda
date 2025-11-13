@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shaina C. Arpilleda - Nursing Student</title>
+  <style>
+  :root{--primary:#ff69b4;--secondary:#e91e8c;--accent:#ff1493;--light:#fff5f7;--text:#333;--dark-pink:#d81b84}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;color:var(--text);background:#fff}
+  header{background:linear-gradient(135deg,#ff1493,#ff69b4,#e91e8c);color:#fff;padding:0.8rem 1rem;display:flex;align-items:center;justify-content:space-between;position:relative}
+  header .logo{font-size:1.2rem;font-weight:bold;letter-spacing:1px;text-transform:uppercase;margin-right:auto}
+  header h1{display:none}
+  header p{display:none}
+  .hamburger{display:none;flex-direction:column;cursor:pointer;position:relative;gap:6px}
+  .hamburger span{width:25px;height:3px;background:#fff;border-radius:2px;transition:0.3s}
+  .hamburger.active span:nth-child(1){transform:rotate(45deg) translateY(12px)}
+  .hamburger.active span:nth-child(2){opacity:0}
+  .hamburger.active span:nth-child(3){transform:rotate(-45deg) translateY(-10px)}
+  nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+  nav.mobile-hidden{display:none}
+  nav a{color:#fff;text-decoration:none;padding:0.6rem 1rem;border-radius:4px;transition:0.3s;font-size:0.95rem}
+  nav a:hover{background:rgba(255,255,255,0.2)}
+  main{max-width:900px;margin:0 auto;padding:2rem 1rem}
+  section{margin-bottom:3rem}
+  h2{color:var(--secondary);font-size:2rem;margin-bottom:1.5rem;text-align:center}
+  h3{color:var(--accent);margin-top:1.5rem;margin-bottom:1rem}
+  .hero{text-align:center;padding:2rem 0;border-bottom:2px solid var(--light)}
+  .hero blockquote{font-size:1.3rem;font-style:italic;color:var(--secondary);margin:1.5rem 0;font-weight:300}
+  .hero p{font-size:1rem;margin:1rem 0}
+  .profile-section{text-align:center;margin:2rem 0}
+  .profile-img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);box-shadow:0 4px 15px rgba(233,30,140,0.3);display:inline-block;cursor:pointer;transition:0.3s}
+  .profile-img:hover{transform:scale(1.05)}
+  .profile-section p{margin-top:1rem;font-size:0.95rem;color:#666}
+  table{width:100%;max-width:600px;margin:1.5rem auto;border-collapse:collapse;background:var(--light)}
+  table td{padding:0.8rem;border:1px solid #ffb3d9}
+  table td:first-child{font-weight:bold;color:var(--accent);width:35%}
+  .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin:2rem 0}
+  .value{text-align:center;padding:1.5rem;background:var(--light);border-radius:8px;border-left:4px solid var(--accent)}
+  .value-icon{font-size:2rem;margin-bottom:0.5rem}
+  .value h4{color:var(--accent);margin:0.5rem 0}
+  .value p{font-size:0.95rem;color:#666}
+  .interests{text-align:center;font-size:1rem;line-height:2}
+  .interests span{display:inline-block;margin:0.3rem 0.5rem;padding:0.3rem 0.6rem;background:var(--light);border-radius:4px}
+  .modal{display:none;position:fixed;z-index:1000;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.8)}
+  .modal.active{display:flex;align-items:center;justify-content:center}
+  .modal-content{position:relative;max-width:90%;max-height:90%;background:#fff;padding:1rem;border-radius:8px}
+  .modal-content img{max-width:100%;max-height:80vh;object-fit:contain}
+  .close{position:absolute;top:1rem;right:1.5rem;font-size:2rem;cursor:pointer;color:#666}
+  .close:hover{color:#000}
+  .gallery-img{cursor:pointer;transition:0.3s}
+  .gallery-img:hover{transform:scale(1.05);filter:brightness(1.1)}
+  footer{background:var(--light);padding:1.5rem;text-align:center;color:#666;border-top:2px solid #ffb3d9}
+  footer a{color:var(--accent);text-decoration:none;font-weight:500}
+  footer a:hover{text-decoration:underline}
+  .iframe-section{background:var(--light);padding:1.5rem;border-radius:8px;margin:2rem 0}
+  iframe{width:100%;height:300px;border:2px solid var(--accent);border-radius:4px}
+  @media(max-width:768px){
+    header{padding:0.8rem 1rem;flex-direction:column;align-items:flex-start}
+    header .logo{margin-right:auto}
+    header h1{display:none}
+    header p{display:none}
+    .hamburger{display:flex;position:absolute;right:1rem;top:50%;transform:translateY(-50%)}
+    nav{position:absolute;top:3.5rem;right:0;left:0;flex-direction:column;background:linear-gradient(135deg,#ff1493,#ff69b4,#e91e8c);padding:1rem;gap:0;border-radius:0 0 8px 8px;box-shadow:0 4px 8px rgba(0,0,0,0.1)}
+    nav.mobile-hidden{display:none!important}
+    nav a{text-align:center;padding:1rem;border-bottom:1px solid rgba(255,255,255,0.1);width:100%}
+    nav a:last-child{border-bottom:none}
+    main{padding:1.5rem 1rem}
+    h2{font-size:1.5rem}
+    .profile-img{width:180px;height:180px}
+    .values{grid-template-columns:1fr}
+    iframe{height:200px}
+    .interests span{margin:0.2rem 0.3rem;font-size:0.9rem}
+    table{font-size:0.9rem}
+    table td{padding:0.6rem}
+  }
+  @media(max-width:480px){
+    header h1{font-size:1.3rem}
+    header p{font-size:0.75rem}
+    main{padding:1rem}
+    h2{font-size:1.2rem;margin-bottom:1rem}
+    .profile-img{width:120px;height:120px}
+    section{margin-bottom:2rem}
+    .hero blockquote{font-size:1rem}
+    .interests{font-size:0.9rem;line-height:1.5}
+    .interests span{display:block;margin:0.3rem 0}
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🩺 Shaina</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav id="nav-menu" class="mobile-hidden">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="gallery.html">Photo Gallery</a>
+      <a href="guestbook.html">Guestbook</a>
+      <a href="contact.html">Contact & Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome</h2>
+      <div class="profile-section">
+        <img src="Picture1.jpg" alt="Shaina Arpilleda Profile" class="profile-img">
+        <p><strong>Passionate about healthcare and making a difference</strong></p>
+      </div>
+      <blockquote>"Sunsets remind me of the beauty in peaceful moments—a reflection of what I seek to bring to nursing: calm amidst chaos, care amidst crisis."</blockquote>
+      <p>I'm a dedicated nursing student from Cantilan, Surigao del Sur, passionate about making a positive difference in people's lives through compassionate care.</p>
+    </section>
+
+    <section>
+      <h2>Personal Information</h2>
+      <table>
+        <tr><td>Name</td><td>Shaina C. Arpilleda</td></tr>
+        <tr><td>Age</td><td>20</td></tr>
+        <tr><td>From</td><td>Cantilan, Surigao del Sur</td></tr>
+        <tr><td>Track</td><td>BS Nursing – 3rd Year Student</td></tr>
+        <tr><td>Email</td><td><a href="mailto:shainaarpilleda780@gmail.com" style="color:var(--accent)">shainaarpilleda780@gmail.com</a></td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>My Values</h2>
+      <div class="values">
+        <div class="value">
+          <div class="value-icon">💙</div>
+          <h4>Compassionate</h4>
+          <p>Caring deeply for patients and putting their wellbeing at the heart of my practice</p>
+        </div>
+        <div class="value">
+          <div class="value-icon">🌅</div>
+          <h4>Mindful</h4>
+          <p>Finding peace in quiet moments and bringing calm to stressful situations</p>
+        </div>
+        <div class="value">
+          <div class="value-icon">⚕️</div>
+          <h4>Dedicated</h4>
+          <p>Committed to excellence in healthcare and continuous personal growth</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>My Interests & Hobbies</h2>
+      <div class="interests">
+        <span>🌅 Sunsets</span>
+        <span>📚 Documentaries</span>
+        <span>⚕️ Patient Care</span>
+        <span>🤝 Community Service</span>
+        <span>🌿 Nature</span>
+        <span>📖 Learning</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Shaina C. Arpilleda | All Rights Reserved</p>
+    <p><a href="guestbook.html">Sign My Guestbook</a> | <a href="contact.html">Get In Touch</a></p>
+  </footer>
+
+  <div id="imageModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImage" src="" alt="Zoomed image">
+    </div>
+  </div>
+
+  <script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('nav-menu');
+  hamburger.addEventListener('click', ()=>{
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('mobile-hidden');
+  });
+  navMenu.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      hamburger.classList.remove('active');
+      navMenu.classList.add('mobile-hidden');
+    });
+  });
+
+  const modal = document.getElementById('imageModal');
+  const modalImg = document.getElementById('modalImage');
+  const closeBtn = document.querySelector('.close');
+  
+  document.querySelectorAll('.profile-img, .gallery-img').forEach(img => {
+    img.addEventListener('click', function(){
+      modal.classList.add('active');
+      modalImg.src = this.src;
+    });
+  });
+
+  closeBtn.addEventListener('click', ()=>{
+    modal.classList.remove('active');
+  });
+
+  modal.addEventListener('click', (e)=>{
+    if(e.target === modal){
+      modal.classList.remove('active');
+    }
+  });
+
+  document.addEventListener('keydown', (e)=>{
+    if(e.key === 'Escape'){
+      modal.classList.remove('active');
+    }
+  });
+  </script>
+</body>
+</html>

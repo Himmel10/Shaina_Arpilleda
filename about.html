@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About Me - Shaina Arpilleda</title>
+  <style>
+  :root{--primary:#ff69b4;--secondary:#e91e8c;--accent:#ff1493;--light:#fff5f7;--text:#333}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;color:var(--text);background:#fff}
+  header{background:linear-gradient(135deg,#ff1493,#ff69b4,#e91e8c);color:#fff;padding:0.8rem 1rem;display:flex;align-items:center;justify-content:space-between;position:relative}
+  header .logo{font-size:1.2rem;font-weight:bold;letter-spacing:1px;text-transform:uppercase;margin-right:auto}
+  header h1{display:none}
+  .hamburger{display:none;flex-direction:column;cursor:pointer;position:relative;gap:6px}
+  .hamburger span{width:25px;height:3px;background:#fff;border-radius:2px;transition:0.3s}
+  .hamburger.active span:nth-child(1){transform:rotate(45deg) translateY(12px)}
+  .hamburger.active span:nth-child(2){opacity:0}
+  .hamburger.active span:nth-child(3){transform:rotate(-45deg) translateY(-10px)}
+  nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+  nav.mobile-hidden{display:none}
+  nav a{color:#fff;text-decoration:none;padding:0.6rem 1rem;border-radius:4px;transition:0.3s;font-size:0.95rem}
+  nav a:hover{background:rgba(255,255,255,0.2)}
+  main{max-width:900px;margin:0 auto;padding:2rem 1rem}
+  section{margin-bottom:3rem}
+  h2{color:var(--secondary);font-size:2rem;margin-bottom:1.5rem;text-align:center}
+  p{margin-bottom:1rem;line-height:1.8}
+  table{width:100%;max-width:600px;margin:1.5rem auto;border-collapse:collapse;background:var(--light)}
+  table td{padding:0.8rem;border:1px solid #ffb3d9}
+  table td:first-child{font-weight:bold;color:var(--accent);width:35%}
+  footer{background:var(--light);padding:1.5rem;text-align:center;color:#666;border-top:2px solid #ffb3d9}
+  footer a{color:var(--accent);text-decoration:none;font-weight:500}
+  footer a:hover{text-decoration:underline}
+  @media(max-width:768px){
+    header{padding:0.8rem 1rem;flex-direction:column;align-items:flex-start}
+    header .logo{margin-right:auto}
+    header h1{display:none}
+    .hamburger{display:flex;position:absolute;right:1rem;top:50%;transform:translateY(-50%)}
+    nav{position:absolute;top:3.5rem;right:0;left:0;flex-direction:column;background:linear-gradient(135deg,#ff1493,#ff69b4,#e91e8c);padding:1rem;gap:0;border-radius:0 0 8px 8px;box-shadow:0 4px 8px rgba(0,0,0,0.1)}
+    nav.mobile-hidden{display:none!important}
+    nav a{text-align:center;padding:1rem;border-bottom:1px solid rgba(255,255,255,0.1);width:100%}
+    nav a:last-child{border-bottom:none}
+    main{padding:1.5rem 1rem}
+    h2{font-size:1.5rem}
+    table{font-size:0.9rem}
+    table td{padding:0.6rem}
+  }
+  @media(max-width:480px){
+    header h1{font-size:1.3rem}
+    main{padding:1rem}
+    h2{font-size:1.2rem;margin-bottom:1rem}
+    p{font-size:0.95rem}
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🩺 Shaina</div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav id="nav-menu" class="mobile-hidden">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="gallery.html">Photo Gallery</a>
+      <a href="guestbook.html">Guestbook</a>
+      <a href="contact.html">Contact & Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>Hi! I'm Shaina C. Arpilleda, a 20-year-old nursing student from Cantilan, Surigao del Sur, currently in my third year at St. Paul University Surigao. I'm passionate about healthcare and dedicated to making a positive difference in people's lives through compassion and service.</p>
+      
+      <p>In my free time, you'll often find me watching sunsets, appreciating the tranquility and a moment of peace amidst my studies. The serene beauty of a sunset reminds me why I chose nursing—to bring calm and care to those who need it most.</p>
+      
+      <p>I also enjoy documentaries that explore social issues and inspire change, reminding me of the deeper purpose behind my chosen path in nursing. These stories fuel my commitment to becoming a nurse who not only provides excellent clinical care but also advocates for meaningful change in healthcare and society.</p>
+    </section>
+
+    <section>
+      <h2>Key Information</h2>
+      <table>
+        <tr><td>Full Name</td><td>Shaina C. Arpilleda</td></tr>
+        <tr><td>Age</td><td>20</td></tr>
+        <tr><td>Location</td><td>Cantilan, Surigao del Sur</td></tr>
+        <tr><td>University</td><td>St. Paul University Surigao</td></tr>
+        <tr><td>Program</td><td>BS Nursing (3rd Year)</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>What Drives Me</h2>
+      <table>
+        <tr><td>💙 Compassion</td><td>Deep care for patient wellbeing and human connection</td></tr>
+        <tr><td>🌅 Mindfulness</td><td>Finding peace and clarity in life's moments</td></tr>
+        <tr><td>📚 Learning</td><td>Continuous growth through education and real-world experience</td></tr>
+        <tr><td>🤝 Service</td><td>Making a positive impact in my community and beyond</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Shaina C. Arpilleda | <a href="index.html">Back to Home</a></p>
+  </footer>
+
+  <script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('nav-menu');
+  hamburger.addEventListener('click', ()=>{
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('mobile-hidden');
+  });
+  navMenu.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      hamburger.classList.remove('active');
+      navMenu.classList.add('mobile-hidden');
+    });
+  });
+  </script>
+</body>
+</html>
